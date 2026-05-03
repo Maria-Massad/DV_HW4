@@ -1,5 +1,0 @@
-./verif/mem_pkg.sv
-design/mem_if.sv
-design/my_mem.sv
-verif/program_test.sv
-verif/top.sv

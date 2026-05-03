@@ -1,6 +1,0 @@
-{"vcs1":{"timestamp_begin":1777737824.702449005, "rt":0.14, "ut":0.08, "st":0.05}}
-{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1777737824.228286914}
-{"VCS_COMP_START_TIME": 1777737824.228286914}
-{"VCS_COMP_END_TIME": 1777737824.913734506}
-{"VCS_USER_OPTIONS": "-sverilog -f flist.f -o simv -debug_all"}
-{"vcs1": {"peak_mem": 315232}}

@@ -1,0 +1,16 @@
+csrc/
+simv
+simv.daidir/
+verdiLog/
+vfastLog/
+novas_dump.log
+novas.conf
+novas.rc
+ucli.key
+waves.vcd
+waves.fsdb
+waves.vcd.fsdb
+*.log
+*.key
+*.fsdb
+*.vcd

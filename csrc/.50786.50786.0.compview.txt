@@ -1,9 +1,0 @@
-{"vcs1":{"timestamp_begin":1777757557.607580802, "rt":0.40, "ut":0.25, "st":0.14}}
-{"vcselab":{"timestamp_begin":1777757558.085675840, "rt":0.39, "ut":0.30, "st":0.10}}
-{"link":{"timestamp_begin":1777757558.538056553, "rt":0.15, "ut":0.09, "st":0.06}}
-{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1777757557.162671456}
-{"VCS_COMP_START_TIME": 1777757557.162671456}
-{"VCS_COMP_END_TIME": 1777757558.756767217}
-{"VCS_USER_OPTIONS": "-sverilog -f flist.f -o simv"}
-{"vcs1": {"peak_mem": 330668}}
-{"stitch_vcselab": {"peak_mem": 226568}}
