@@ -1,0 +1,20 @@
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  May  3 21:14 2026
+[650] data_out = 6c
+[1050] data_out = 1a1
+[1450] data_out = 1c8
+[1850] data_out = 17
+[2250] data_out = 1dc
+[2650] data_out = 22
+[3050] data_out = 65
+[3450] data_out = 1b5
+[3850] data_out = 162
+[4250] data_out = ee
+[4250] Total errors = 0
+$finish called from file "verif/program_test.sv", line 105.
+$finish at simulation time                 4250
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 4250
+CPU Time:      0.360 seconds;       Data structure size:   0.0Mb
+Sun May  3 21:14:22 2026
